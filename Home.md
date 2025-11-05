@@ -6,3 +6,7 @@ There are a bunch of well known games that inspire me to make Moxira. These game
 * Terraria (and their huge storyline, NPCs, and weapons & stuff.)
 * Minecraft (and the 3D experience and such)
 * Vintage Story (and the realism they bring)
+* Bloxd.io (and online experience of minecraft)
+* Luanti (Formerly Minetest) (and the open sourced features and such!)
+
+If you want to see our road map. In this wiki, consider checking the page at "Road Maps and Checklist"
