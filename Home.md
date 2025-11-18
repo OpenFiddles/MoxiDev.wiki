@@ -1,5 +1,5 @@
 
-<img width="1500" height="400" alt="Untitled2_20251101211615" src="https://github.com/user-attachments/assets/e23b1e5a-d574-42c9-a904-d6f3947b45b7" />
+<img width="1500" height="300" alt="Untitled2_20251101211615" src="https://github.com/user-attachments/assets/e23b1e5a-d574-42c9-a904-d6f3947b45b7" />
 
 Wiki authored by XI
 
