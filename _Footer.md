@@ -1,1 +1,1 @@
-`Copyright XDX @ 2025, all rights reserved`
+`Copyright XDX @ 2025, all rights reserved, and publicly owned and ran by the community!`
