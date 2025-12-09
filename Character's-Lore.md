@@ -1,0 +1,9 @@
+# Character's Lore and Story
+## Moxi's Understandables And Situations
+<img width="300" height="300" alt="Untitled18_20251117071630" src="https://github.com/user-attachments/assets/115bd95a-7c4a-485d-b350-68f375fbc335" />
+
+Moxi was a young girl who was passionate about almost everything! Who loved to sit out and run around, she was never in a mood to not do anything! Until one day. She found letters of her parents do not want her here. If they kill her, they can get all of the money needed to earn more money! Sad, but instead of running away. She decides to do attempt suicide. The only way. Well, they wanted her dead. And after seeing the notes and ketters. (Ketters in this world are Letters but more better and maniac writings of somebody who they don't like.) She attempted to jump off a bridge. She did not died. "aw..." she attempted to do it again, somehow the authority is sad. They did not support her, nor listening to the abuse she've been receiving. "Sleeping and Fet. Pills? OOOHH GOODY!!", Moxi decides to try it again. But this time, overdose the drugs. And she finally did. She cried a long with it. And she was at forever rest. 
+
+She appeared in heaven, and she was good, even tho she committed suicide. Lord forgive her. Now, hell shall rain on her parents. Well, it was almost time for the gods to leave (in this world.) they transfer the powers to her. AND she became a god. And she was free to do whatever she want. And time for a little revenge. She is gonna make her parents miserable and sad. And worse. 
+
+_THIS IS A WORK OF FICTION!! PLEASE DO NOT ATTEMPT SUICIDE AND EXPECT TO BECOME A GOD! IF YOU IS HAVING A MENTAL CRISES SUCH AS HAVING SUICIDAL THOUGHTS, CONTACT 988 LIFELINE! YOU IS NOT ALONE!_
