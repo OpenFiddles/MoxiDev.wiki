@@ -15,3 +15,5 @@ There are a bunch of well known games that inspire me to make Moxira. These game
 * Luanti (Formerly Minetest) (and the open sourced features and such!)
 
 If you want to see our road map. In this wiki, consider checking the page at "Road Maps and Checklist"
+
+_Warning: this game may or may not contain disturbing content and lore. If you is incapable of understanding or comprehend what this game is trying to convey (like **ITS FICTION…. NOT REALL!**) consider leaving the page immediately and you won’t be able to play this game. Nor see its lore. Thanks for understanding! :)_
