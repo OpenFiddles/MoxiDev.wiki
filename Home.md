@@ -1,10 +1,10 @@
 
 <img width="1500" height="300" alt="Untitled2_20251101211615" src="https://github.com/user-attachments/assets/e23b1e5a-d574-42c9-a904-d6f3947b45b7" />
 
-Wiki authored by XI
+Wiki authored by XiLy
 
 # About MoxiDev and Moxira
-MoxiDev is just a code name for Moxira itself when we develop Moxira. Now, I am XI (Not revealing my name just yet), I am the founder of XiStudios and right here, right now, before you stands a yet-to-be-good game known as Moxira. Its little known and yet I have big ideas. Thanks for FreeWave for helping me with this project.
+MoxiDev is just a code name for Moxira itself when we develop Moxira. Now, I am XiLy (Not revealing my name just yet), I am the founder of XiLyStudios and right here, right now, before you stands a yet-to-be-good game known as Moxira. Its little known and yet I have big ideas. Thanks for FreeWave for helping me with this project.
 
 ## Who Inspired Me? 
 There are a bunch of well known games that inspire me to make Moxira. These games are (and their amazing features.):
