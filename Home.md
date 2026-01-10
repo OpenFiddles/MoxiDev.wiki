@@ -4,7 +4,7 @@
 Wiki authored by XiLy
 
 # About MoxiDev and Moxira
-MoxiDev is just a code name for Moxira itself when we develop Moxira. Now, I am XiLy (Not revealing my name just yet), I am the founder of XiLyStudios and right here, right now, before you stands a yet-to-be-good game known as Moxira. Its little known and yet I have big ideas. Thanks for FreeWave for helping me with this project.
+MoxiDev is just a code name for Moxira itself when we develop Moxira. Now, I am XiLy (Not revealing my name just yet), I am the founder of XiLyStudios and right here, right now, before you stands a yet-to-be-good game known as Moxira. It’s little known and yet I have big ideas. Thanks for FreeformWave and ECdevl for helping me with this project.
 
 ## Who Inspired Me? 
 There are a bunch of well known games that inspire me to make Moxira. These games are (and their amazing features.):
