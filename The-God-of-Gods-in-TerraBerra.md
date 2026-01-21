@@ -1,5 +1,5 @@
 **_(Takes place after she left the world permanently.)_**
-`#MoxiraCharacterLorem `
+`#MoxiraCharacterLorem`
 
 _Where am I?_
 
