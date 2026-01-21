@@ -13,7 +13,7 @@ _But. I thought I wasn’t good._
 
 ?: I mistake it for myself. You did better. You is good.
 
-_But what about my parents? _
+_But what about my parents?_
 
 ?: Don’t worry. I got this. You may return and join your friend. He/she has no clue of what he/she is doing. Make me proud and don’t have to regret it… Moxi.
 
